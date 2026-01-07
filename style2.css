@@ -1,0 +1,143 @@
+/* ================= GLOBAL ================= */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background-color: #fafafa;
+    color: #222;
+    scroll-behavior: smooth;
+}
+
+/* ================= HERO SECTION ================= */
+.hero-section {
+    padding: 90px 0;
+}
+
+/* ================= PROFILE PHOTO ================= */
+/* Perfect circle like sample image */
+.hero-img {
+    width: 250px;
+    height: 300px;           /* SAME width & height */
+    border-radius: 50%;
+    object-fit: cover;       /* fills circle properly */
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s;
+}
+
+.hero-img:hover {
+    transform: scale(1.05);
+}
+
+/* ================= TEXT ================= */
+.hero-name {
+    font-size: 42px;
+    font-weight: 700;
+}
+
+.hero-subtitle {
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.hero-text {
+    max-width: 520px;
+    color: #555;
+    line-height: 1.6;
+}
+
+/* ================= CIRCLE BUTTONS ================= */
+.circle-buttons {
+    margin-top: 30px;
+}
+
+.circle {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    width: 95px;
+    height: 95px;
+    border-radius: 50%;
+    margin-right: 12px;
+    text-decoration: none;
+    color: #000;
+    font-weight: 600;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.circle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.25);
+}
+
+/* COLORS MATCHING SAMPLE */
+.resume   { background: #b8e35c; }
+.research { background: #f4b400; }
+.outreach { background: #8adbdc; }
+.personal { background: #d6d6d6; }
+
+/* ================= SECTIONS ================= */
+.section {
+    padding: 80px 0;
+    animation: fadeUp 0.8s ease-in;
+}
+
+.light-bg {
+    background-color: #ffffff;
+}
+
+.section-title {
+    font-weight: 700;
+    margin-bottom: 35px;
+}
+
+/* ================= CARDS (RESUME / CONTACT) ================= */
+.info-card {
+    background: #93c6ad;
+    padding: 25px;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    transition: transform 0.3s;
+}
+
+.info-card:hover {
+    transform: translateY(-8px);
+}
+
+/* ================= PROJECTS ================= */
+.project-box {
+    padding: 30px;
+    border-radius: 18px;
+    background: #949b47;
+    border-left: 6px solid #4f46e5;
+    transition: 0.3s;
+}
+
+.project-box:hover {
+    background: #ffffff;
+    transform: translateX(8px);
+}
+
+/* ================= SKILLS ================= */
+.skill span {
+    font-weight: 600;
+}
+
+/* ================= FOOTER ================= */
+footer {
+    padding: 18px;
+    background: #130808;
+    font-size: 14px;
+    color: #ffffff;   /* ← ADD THIS LINE */
+    text-align: center;
+}
+
+
+/* ================= ANIMATION ================= */
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
